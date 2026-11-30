@@ -1439,13 +1439,13 @@ To simplify state management for server actions, and remove the need for _client
 
 The React documentation describes the `useActionState` hook as a hook that "**allows you to update state based on the result of a form action**."
 
-But this does NOT mean that you can only use the `useActionState` hook with forms.
+But this does NOT mean that you can only* use the `useActionState` hook with forms.
 
-- You can also use it to _manage_ **button clicks** and other **events**, as long as you have **an action** in place.
+- You can also use it to _manage_ button **clicks** and other **events**, as long as you have an _action in place_.
 
 &nbsp;
 
-`NOTE`: Since `useActionState` is a _hook_, you can **NOT use it inside a server component**.
+`NOTE:` Since `useActionState` is a _hook_, you can NOT use it inside a _server component_.
 
 &nbsp;
 
