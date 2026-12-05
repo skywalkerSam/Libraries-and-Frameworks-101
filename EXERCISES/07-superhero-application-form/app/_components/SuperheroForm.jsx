@@ -90,7 +90,12 @@ export function SuperheroForm() {
         <button
           type="submit"
           className="submit-btn"
-          disabled={heroName === "" || realName === "" || powerSource === "" || powers.length === 0}
+          disabled={
+            heroName === "" ||
+            realName === "" ||
+            powerSource === "" ||
+            powers.length === 0
+          }
         >
           Join the League
         </button>
